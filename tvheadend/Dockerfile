@@ -141,7 +141,7 @@ RUN \
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
-ARG PICONS_RELEASE="2026-11-21--01-40-43"
+ARG PICONS_RELEASE="2026-11-28--12-24-26"
 
 COPY requirements.txt /tmp/
 
