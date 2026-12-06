@@ -48,7 +48,7 @@ RUN \
     libxml2-dev=2.13.9-r5 \
     libxslt-dev=1.1.43-r4 \
     linux-headers=7.0.0-r1 \
-    openssl-dev=3.5.9-r1 \
+    openssl-dev=3.5.10-r0 \
     opus-dev=1.6.1-r0 \
     patch=2.8.1-r0 \
     pcre2-dev=10.49-r0 \
@@ -188,7 +188,7 @@ RUN \
     xmltv=1.4.0-r1 \
     zlib=1.4-r0 \
     libxslt=1.1.43-r4 \
-    nginx=1.30.8-r0 \
+    nginx=1.30.8-r2 \
     dotnet8-runtime=8.0.34-r0 \
     py3-pip=26.1.2-r1 \
     linux-firmware-other=20260519-r0 \
