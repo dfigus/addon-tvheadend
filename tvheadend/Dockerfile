@@ -32,7 +32,7 @@ RUN \
     build-base=0.5-r4 \
     cmake=4.2.3-r0 \
     coreutils=9.11-r0 \
-    dbus-dev=1.16.2-r2 \
+    dbus-dev=1.16.6-r0 \
     ffmpeg6-dev=6.1.6-r0 \
     file=5.47-r2 \
     findutils=4.10.0-r1 \
