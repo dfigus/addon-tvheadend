@@ -149,7 +149,7 @@ RUN \
     apk update \
     && apk add --no-cache --virtual .build-deps \
     argtable2=2.13-r1 \
-    musl-dev=1.2.6-r3 \
+    musl-dev=1.2.6-r5 \
     gcc=15.2.0-r5 \
     g++=15.2.0-r5 \
     libxml2-dev=2.13.9-r5 \
